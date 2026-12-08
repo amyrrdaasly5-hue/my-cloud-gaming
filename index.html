@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Cloud Gaming</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+background:#080d19;
+color:white;
+font-family:Arial,sans-serif;
+}
+header{
+padding:22px;
+background:#111a2b;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+.logo{font-size:23px;font-weight:bold;color:#58a6ff}
+main{padding:22px;max-width:900px;margin:auto}
+.hero{
+padding:28px 20px;
+border-radius:18px;
+background:linear-gradient(135deg,#142c53,#25164b);
+margin-top:20px;
+}
+h1{font-size:27px}
+p{color:#b9c5d8;line-height:1.9}
+.games{
+display:grid;
+grid-template-columns:1fr;
+gap:18px;
+margin-top:25px;
+}
+.game{
+background:#131e30;
+border:1px solid #253650;
+border-radius:16px;
+overflow:hidden;
+}
+.game img{width:100%;height:175px;object-fit:cover}
+.info{padding:17px}
+button{
+width:100%;
+padding:13px;
+border:0;
+border-radius:10px;
+background:#2678ef;
+color:white;
+font-size:16px;
+font-weight:bold;
+}
+.status{color:#46d99a;font-size:13px}
+footer{text-align:center;padding:30px;color:#8291a8}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">☁ My Cloud Gaming</div>
+<div>🎮</div>
+</header>
+
+<main>
+<section class="hero">
+<h1>دنیای بازی‌های ابری!</h1>
+<p>بازی‌های کامپیوتری را مستقیماً روی گوشی خود تجربه کن؛ بدون نیاز به نصب بازی روی گوشی.</p>
+<p class="status">● پنل بازی شخصی</p>
+</section>
+
+<h2>کتابخانه بازی‌ها</h2>
+
+<div class="games">
+<div class="game">
+<img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=800">
+<div class="info">
+<h3>GTA V</h3>
+<p>جهان آزاد و رانندگی</p>
+<button onclick="alert('سرور اجرای GTA V هنوز راه‌اندازی نشده است.')">اجرای بازی</button>
+</div>
+</div>
+
+<div class="game">
+<img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800">
+<div class="info">
+<h3>GTA IV</h3>
+<p>ماجراجویی در شهر</p>
+<button onclick="alert('سرور اجرای GTA IV هنوز راه‌اندازی نشده است.')">اجرای بازی</button>
+</div>
+</div>
+
+<div class="game">
+<img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?w=800">
+<div class="info">
+<h3>BeamNG.drive</h3>
+<p>شبیه‌ساز رانندگی واقع‌گرایانه</p>
+<button onclick="alert('سرور اجرای BeamNG هنوز راه‌اندازی نشده است.')">اجرای بازی</button>
+</div>
+</div>
+</div>
+</main>
+
+<footer>My Cloud Gaming © 2026</footer>
+</body>
+</html>
